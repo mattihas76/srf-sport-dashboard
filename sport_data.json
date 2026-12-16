@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "16.12.2026 02:01",
+  "lastUpdated": "16.12.2026 16:51",
   "categories": [
     {
       "name": "Fussball",
@@ -7,14 +7,14 @@
       "url": "https://www.srf.ch/sport/fussball",
       "articles": [
         {
+          "title": "Letztes Spiel in CL-Ligaphase Für Servette Chênois geht es ums europäische Überwintern Trotz nur eines Sieges aus fünf Spielen können die Genferinnen am Mittwoch in die K.o.-Phase einziehen.",
+          "url": "https://www.srf.ch/sport/fussball/frauen-fussball/letztes-spiel-in-cl-ligaphase-fuer-servette-chenois-geht-es-ums-europaeische-ueberwintern",
+          "image": "https://www.srf.ch/static/cms/images/320ws/c847ca.webp"
+        },
+        {
           "title": "Haaland an der Spitze abgelöst 250 Mio. Euro: Yamal stellt Marktwert-Rekord auf Spaniens Welt- und Europameister Lamine Yamal ist der erste Profi mit einem Marktwert von 250 Millionen Euro.",
           "url": "https://www.srf.ch/sport/fussball/internationale-ligen/haaland-an-der-spitze-abgeloest-250-mio-euro-yamal-stellt-marktwert-rekord-auf",
           "image": "https://www.srf.ch/static/cms/images/320ws/efe3f3.webp"
-        },
-        {
-          "title": "Strategie bis 2030 SFV will den Boom nutzen Der Schweizer Fussball verzeichnet Rekordzahlen. Mit der Strategie bis 2030 will der SFV diese Entwicklung vorantreiben.",
-          "url": "https://www.srf.ch/sport/fussball/fussball-allgemein/strategie-bis-2030-sfv-will-den-boom-nutzen",
-          "image": "https://www.srf.ch/static/cms/images/320ws/b536d7.webp"
         }
       ]
     },
@@ -24,14 +24,14 @@
       "url": "https://www.srf.ch/sport/eishockey",
       "articles": [
         {
-          "title": "Champions Hockey League Davos und Freiburg bleiben im Viertelfinal auf der Strecke Der HCD und Gottéron können ihre Viertelfinal-Duelle in der Champions Hockey League im Rückspiel nicht mehr drehen.",
-          "url": "https://www.srf.ch/sport/eishockey/champions-hockey-league/champions-hockey-league-davos-und-freiburg-bleiben-im-viertelfinal-auf-der-strecke",
-          "image": "https://www.srf.ch/static/cms/images/320ws/e18fca.webp"
+          "title": "Schweizer Eishockey-News Nach knapp 23 Jahren: Eishockey-Nati kehrt nach Zug zurück",
+          "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/schweizer-eishockey-news-nach-knapp-23-jahren-eishockey-nati-kehrt-nach-zug-zurueck",
+          "image": "https://www.srf.ch/static/cms/images/320ws/8d09484.webp"
         },
         {
-          "title": "Zurück bei Nashville und Josi Niederreiter: «Es fühlt sich an wie ein Nachhausekommen» Nino Niederreiter ist nach seinem Transfer zu Nashville überglücklich. Gemeinsam mit Roman Josi will er in die Playoffs.",
-          "url": "https://www.srf.ch/sport/eishockey/nhl/zurueck-bei-nashville-und-josi-niederreiter-es-fuehlt-sich-an-wie-ein-nachhausekommen",
-          "image": "https://www.srf.ch/static/cms/images/320ws/add3d46.webp"
+          "title": "National League am Mittwoch Audio-Konferenz mit Zug – Biel und Bern – Lugano Verfolgen Sie das Geschehen vom Mittwoch in der National League mit 6 Partien bei SRF in der Audio-Konferenz.",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-audio-konferenz-mit-zug-biel-und-bern-lugano",
+          "image": "https://www.srf.ch/static/cms/images/320ws/aa7aa1.webp"
         }
       ]
     },
@@ -58,14 +58,14 @@
       "url": "https://www.srf.ch/sport/mehr-sport",
       "articles": [
         {
-          "title": "Für Brisbane 2032 Pferdesport auf Olympia-Streichliste Die Reiterinnen und Reiter könnten der Reform des Olympia-Programms zum Opfer fallen.",
-          "url": "https://www.srf.ch/sport/mehr-sport/fuer-brisbane-2032-pferdesport-auf-olympia-streichliste",
-          "image": "https://www.srf.ch/static/cms/images/320ws/53c1b9d.webp"
+          "title": "Es fehlt weiterhin an Geld Eine Schwimm-EM in Basel wird immer unrealistischer Es hätte der erste Schwimm-Grossanlass in der Schweiz werden sollen. Aus der Kurzbahn-EM 2027 wird aber wohl nichts.",
+          "url": "https://www.srf.ch/sport/mehr-sport/schwimmen/es-fehlt-weiterhin-an-geld-eine-schwimm-em-in-basel-wird-immer-unrealistischer-1",
+          "image": "https://www.srf.ch/static/cms/images/320ws/e1afee3.webp"
         },
         {
-          "title": "«Switzerland 2038» Schweizer Olympiakandidatur geht in den «gezielten Dialog» Die Schweizer Kandidatur für Olympische Winterspiele 2038 nimmt die drittletzte Hürde.",
-          "url": "https://www.srf.ch/sport/mehr-sport/switzerland-2038-schweizer-olympiakandidatur-geht-in-den-gezielten-dialog",
-          "image": "https://www.srf.ch/static/cms/images/320ws/8dff0c.webp"
+          "title": "News aus dem Skisport Monney wieder bester Schweizer – auch Odermatt schnell",
+          "url": "https://www.srf.ch/sport/mehr-sport/wintersport/news-aus-dem-skisport-monney-wieder-bester-schweizer-auch-odermatt-schnell",
+          "image": "https://www.srf.ch/static/cms/images/320ws/877a06.webp"
         }
       ]
     }
