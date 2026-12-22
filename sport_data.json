@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "21.12.2026 14:35",
+  "lastUpdated": "22.12.2026 13:41",
   "categories": [
     {
       "name": "Fussball",
@@ -7,14 +7,14 @@
       "url": "https://www.srf.ch/sport/fussball",
       "articles": [
         {
-          "title": "News rund um die Frauen-Nati Schweizerinnen in Zürich gegen die Weltmeisterinnen aus Spanien",
-          "url": "https://www.srf.ch/sport/fussball/frauen-nationalteam/news-rund-um-die-frauen-nati-schweizerinnen-in-zuerich-gegen-die-weltmeisterinnen-aus-spanien",
-          "image": "https://www.srf.ch/static/cms/images/320ws/ce89ab.webp"
+          "title": "Bescherung in der Super League Wellness für Lugano – Pyramiden für den FCZ – Beton für Thun Weihnachten steht vor der Tür – wir haben uns für jeden der 12 Super-League-Klubs ein passendes Geschenk ausgedacht.",
+          "url": "https://www.srf.ch/sport/fussball/super-league/bescherung-in-der-super-league-wellness-fuer-lugano-pyramiden-fuer-den-fcz-beton-fuer-thun",
+          "image": "https://www.srf.ch/static/cms/images/320ws/ed7e5d.webp"
         },
         {
-          "title": "Im spanischen Cup Schertenleib trifft für Barça aus grosser Distanz Sydney Schertenleib glänzt beim souveränen 5:0-Sieg über Logrono mit einem nicht alltäglichen Tor.",
-          "url": "https://www.srf.ch/sport/fussball/frauen-fussball/im-spanischen-cup-schertenleib-trifft-fuer-barca-aus-grosser-distanz",
-          "image": "https://www.srf.ch/static/cms/images/320ws/f197db0.webp"
+          "title": "Internationale Fussball-News Neymar macht weiter und verlängert bei Jugendklub Santos",
+          "url": "https://www.srf.ch/sport/fussball/internationale-ligen/internationale-fussball-news-neymar-macht-weiter-und-verlaengert-bei-jugendklub-santos",
+          "image": "https://www.srf.ch/static/cms/images/320ws/ee8890.webp"
         }
       ]
     },
@@ -24,14 +24,14 @@
       "url": "https://www.srf.ch/sport/eishockey",
       "articles": [
         {
-          "title": "Josi zweifacher Assistgeber Trotz Meier-Doppelpack: Predators bezwingen Devils Dank der Wende zum 3:2 im Schlussdrittel gewinnt Nashville in Newark. Timo Meier erzielt seine Saisontore 15 und 16.",
-          "url": "https://www.srf.ch/sport/eishockey/nhl/josi-zweifacher-assistgeber-trotz-meier-doppelpack-predators-bezwingen-devils",
-          "image": "https://www.srf.ch/static/cms/images/320ws/530624b.webp"
+          "title": "National League am Dienstag Audio-Konferenz mit Derbys in Kloten und im Tessin Verfolgen Sie das Geschehen vom Dienstag in der National League mit 5 Partien bei SRF in der Audio-Konferenz.",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-dienstag-audio-konferenz-mit-derbys-in-kloten-und-im-tessin",
+          "image": "https://www.srf.ch/static/cms/images/320ws/c44c5f.webp"
         },
         {
-          "title": "News aus der National League Zugs Tatar für Kopfstoss gegen Langnaus Salzgeber gesperrt",
-          "url": "https://www.srf.ch/sport/eishockey/national-league/news-aus-der-national-league-zugs-tatar-fuer-kopfstoss-gegen-langnaus-salzgeber-gesperrt",
-          "image": "https://www.srf.ch/static/cms/images/320ws/b5fe47.webp"
+          "title": "Neuen Klub gefunden Nach Ausmusterung beim HCD: Lemieux unterschreibt bei Sparta Prag Beim HC Davos war Brendan Lemieux nicht mehr erwünscht. Nun hat er in Tschechien eine neue Aufgabe gefunden.",
+          "url": "https://www.srf.ch/sport/eishockey/national-league/neuen-klub-gefunden-nach-ausmusterung-beim-hcd-lemieux-unterschreibt-bei-sparta-prag",
+          "image": "https://www.srf.ch/static/cms/images/320ws/9535f8.webp"
         }
       ]
     },
@@ -41,14 +41,14 @@
       "url": "https://www.srf.ch/sport/tennis",
       "articles": [
         {
+          "title": "News aus dem Tennis BJK-Cup: Finalrunde ab 2027 in den USA",
+          "url": "https://www.srf.ch/sport/tennis/tennis-allgemein/news-aus-dem-tennis-bjk-cup-finalrunde-ab-2027-in-den-usa",
+          "image": "https://www.srf.ch/static/cms/images/320ws/2c800e.webp"
+        },
+        {
           "title": "Wawrinka-Abschied in Genf Show und Spass – und eine letzte Backhand zum «Fedrinka»-Sieg Mit drei Weggefährten sorgte Stan Wawrinka bei seiner Exhibition «One Last Backhand» für beste Unterhaltung.",
           "url": "https://www.srf.ch/sport/tennis/tennis-allgemein/wawrinka-abschied-in-genf-show-und-spass-und-eine-letzte-backhand-zum-fedrinka-sieg",
           "image": "https://www.srf.ch/static/cms/images/320ws/9e1cd99.webp"
-        },
-        {
-          "title": "Spiel von Licht und Schatten Wawrinka und der lange Schatten Federers Zwischen «Fedrinka» und «Cry Baby»: Die gemeinsame Erfolgsgeschichte zweier Kontrahenten und Freunde.",
-          "url": "https://www.srf.ch/sport/tennis/tennis-allgemein/spiel-von-licht-und-schatten-wawrinka-und-der-lange-schatten-federers",
-          "image": "https://www.srf.ch/static/cms/images/320ws/fc2607.webp"
         }
       ]
     },
@@ -58,14 +58,14 @@
       "url": "https://www.srf.ch/sport/mehr-sport",
       "articles": [
         {
-          "title": "News aus dem Wintersport Goms trägt 2029 die Junioren-WM im Biathlon aus",
-          "url": "https://www.srf.ch/sport/mehr-sport/allgemein/news-aus-dem-wintersport-goms-traegt-2029-die-junioren-wm-im-biathlon-aus",
-          "image": "https://www.srf.ch/static/cms/images/320ws/88442b.webp"
+          "title": "News aus der NHL &amp; NBA Blues siegen spektakulär – Niederhäuser punktet zweistellig",
+          "url": "https://www.srf.ch/sport/mehr-sport/news-aus-der-nhl-nba-blues-siegen-spektakulaer-niederhaeuser-punktet-zweistellig",
+          "image": "https://www.srf.ch/static/cms/images/320ws/ecceb0.webp"
         },
         {
-          "title": "«Sports Awards» 2026 Voting läuft: Dieses Trio steht als «Best Talent» zur Wahl Zur Auswahl zum «Best Talent» 2026 stehen Anja Grossmann (Rad), Gian Stragiotti (Segeln) und Chiara von Moos (Skicross).",
-          "url": "https://www.srf.ch/sport/mehr-sport/sports-awards/sports-awards-2026-voting-laeuft-dieses-trio-steht-als-best-talent-zur-wahl",
-          "image": "https://www.srf.ch/static/cms/images/320ws/da675db.webp"
+          "title": "In eigener Sache «Zwischen Crans-Montana»: Sport-DOK von SRF vor der Heim-WM Zur Einstimmung auf Crans-Montana: In 4 Episoden porträtiert SRF Ski-Persönlichkeiten aus den letzten 4 Jahrzehnten.",
+          "url": "https://www.srf.ch/sport/mehr-sport/allgemein/in-eigener-sache-zwischen-crans-montana-sport-dok-von-srf-vor-der-heim-wm",
+          "image": "https://www.srf.ch/static/cms/images/320ws/716aa5f.webp"
         }
       ]
     }
